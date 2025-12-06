@@ -1,0 +1,19 @@
+/* Style the wrapper div of UserInfo */
+div {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Style all h1 tags (since your component uses h1) */
+h1 {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 10px 0;
+  color: #333;
+}
+
+/* Make "Account Balance" visually highlighted */
+h1:nth-child(2) {
+  color: #0074ff;
+  font-size: 24px;
+}
